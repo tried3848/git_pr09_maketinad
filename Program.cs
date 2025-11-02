@@ -15,3 +15,5 @@ class Person
 
 }
 
+Person Bob = new Person();
+Bob.Print();
