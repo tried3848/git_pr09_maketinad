@@ -8,4 +8,10 @@ class Person
         Console.WriteLine("Создание объекта Person");
     }
 
+    public void Print()
+    {
+        Console.WriteLine($"Имя: {name}  Возраст: {age}");
+    }
+
 }
+
