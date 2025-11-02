@@ -15,5 +15,9 @@ class Person
 
 }
 
+<<<<<<< HEAD
 Person Bob = new Person();
 Bob.Print();
+=======
+Person tom = new Person(); 
+>>>>>>> 6531575 (Create Person instance)
