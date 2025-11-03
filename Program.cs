@@ -2,10 +2,12 @@ class Person
 {
     public string name = “Undefined”;
     public int age = 18;
+    public Company company;
 
     public Person()
     {
         Console.WriteLine("Создание объекта Person");
+	company = new Company();
     }
 
     public void Print()
@@ -15,9 +17,13 @@ class Person
 
 }
 
-<<<<<<< HEAD
 Person Bob = new Person();
 Bob.Print();
-=======
+class Company
+{
+    public string title = "Unknown";
+}
+
+)
 Person tom = new Person(); 
->>>>>>> 6531575 (Create Person instance)
+
